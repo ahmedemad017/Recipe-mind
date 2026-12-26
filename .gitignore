@@ -1,0 +1,17 @@
+# Dataset (downloaded from Kaggle at run time)
+RAW_recipes.csv
+data/
+*.csv.gz
+
+# Python and Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Gradio, credentials and system files
+.gradio/
+kaggle.json
+.env
+.DS_Store
